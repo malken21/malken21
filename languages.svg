@@ -15,12 +15,12 @@
   </defs>
   <g clip-path="url(#bar-clip)">
     <svg x="20" y="50" width="720" height="12">
-      <rect x="0.00%" width="44.46%" height="100%" fill="#b07219" class="bar-rect" style="animation-delay: 0.50s" />
-      <rect x="44.46%" width="13.33%" height="100%" fill="#A97BFF" class="bar-rect" style="animation-delay: 0.55s" />
-      <rect x="57.79%" width="12.22%" height="100%" fill="#dea584" class="bar-rect" style="animation-delay: 0.60s" />
-      <rect x="70.01%" width="7.07%" height="100%" fill="#3572A5" class="bar-rect" style="animation-delay: 0.65s" />
-      <rect x="77.08%" width="3.91%" height="100%" fill="#3178c6" class="bar-rect" style="animation-delay: 0.70s" />
-      <rect x="80.99%" width="3.24%" height="100%" fill="#7355dd" class="bar-rect" style="animation-delay: 0.75s" />
+      <rect x="0.00%" width="44.43%" height="100%" fill="#b07219" class="bar-rect" style="animation-delay: 0.50s" />
+      <rect x="44.43%" width="13.32%" height="100%" fill="#A97BFF" class="bar-rect" style="animation-delay: 0.55s" />
+      <rect x="57.75%" width="12.21%" height="100%" fill="#dea584" class="bar-rect" style="animation-delay: 0.60s" />
+      <rect x="69.96%" width="7.13%" height="100%" fill="#3572A5" class="bar-rect" style="animation-delay: 0.65s" />
+      <rect x="77.09%" width="3.91%" height="100%" fill="#3178c6" class="bar-rect" style="animation-delay: 0.70s" />
+      <rect x="81.00%" width="3.23%" height="100%" fill="#7355dd" class="bar-rect" style="animation-delay: 0.75s" />
       <rect x="84.23%" width="3.13%" height="100%" fill="#e34c26" class="bar-rect" style="animation-delay: 0.80s" />
       <rect x="87.36%" width="2.88%" height="100%" fill="#355570" class="bar-rect" style="animation-delay: 0.85s" />
       <rect x="90.24%" width="2.78%" height="100%" fill="#00ADD8" class="bar-rect" style="animation-delay: 0.90s" />
@@ -46,17 +46,17 @@
     </svg>
   </g>
   <circle class="legend-item" style="animation-delay: 1.00s" cx="30" cy="100" r="5" fill="#b07219" />
-  <text class="legend-item" style="animation-delay: 1.00s" x="45" y="105" fill="#c9d1d9" font-family="sans-serif" font-size="12">Java 44.46%</text>
+  <text class="legend-item" style="animation-delay: 1.00s" x="45" y="105" fill="#c9d1d9" font-family="sans-serif" font-size="12">Java 44.43%</text>
   <circle class="legend-item" style="animation-delay: 1.02s" cx="30" cy="120" r="5" fill="#A97BFF" />
-  <text class="legend-item" style="animation-delay: 1.02s" x="45" y="125" fill="#c9d1d9" font-family="sans-serif" font-size="12">Kotlin 13.33%</text>
+  <text class="legend-item" style="animation-delay: 1.02s" x="45" y="125" fill="#c9d1d9" font-family="sans-serif" font-size="12">Kotlin 13.32%</text>
   <circle class="legend-item" style="animation-delay: 1.04s" cx="30" cy="140" r="5" fill="#dea584" />
-  <text class="legend-item" style="animation-delay: 1.04s" x="45" y="145" fill="#c9d1d9" font-family="sans-serif" font-size="12">Rust 12.22%</text>
+  <text class="legend-item" style="animation-delay: 1.04s" x="45" y="145" fill="#c9d1d9" font-family="sans-serif" font-size="12">Rust 12.21%</text>
   <circle class="legend-item" style="animation-delay: 1.06s" cx="30" cy="160" r="5" fill="#3572A5" />
-  <text class="legend-item" style="animation-delay: 1.06s" x="45" y="165" fill="#c9d1d9" font-family="sans-serif" font-size="12">Python 7.07%</text>
+  <text class="legend-item" style="animation-delay: 1.06s" x="45" y="165" fill="#c9d1d9" font-family="sans-serif" font-size="12">Python 7.13%</text>
   <circle class="legend-item" style="animation-delay: 1.08s" cx="30" cy="180" r="5" fill="#3178c6" />
   <text class="legend-item" style="animation-delay: 1.08s" x="45" y="185" fill="#c9d1d9" font-family="sans-serif" font-size="12">TypeScript 3.91%</text>
   <circle class="legend-item" style="animation-delay: 1.10s" cx="30" cy="200" r="5" fill="#7355dd" />
-  <text class="legend-item" style="animation-delay: 1.10s" x="45" y="205" fill="#c9d1d9" font-family="sans-serif" font-size="12">C# 3.24%</text>
+  <text class="legend-item" style="animation-delay: 1.10s" x="45" y="205" fill="#c9d1d9" font-family="sans-serif" font-size="12">C# 3.23%</text>
   <circle class="legend-item" style="animation-delay: 1.12s" cx="30" cy="220" r="5" fill="#e34c26" />
   <text class="legend-item" style="animation-delay: 1.12s" x="45" y="225" fill="#c9d1d9" font-family="sans-serif" font-size="12">HTML 3.13%</text>
   <circle class="legend-item" style="animation-delay: 1.14s" cx="30" cy="240" r="5" fill="#355570" />
