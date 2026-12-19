@@ -15,26 +15,26 @@
   </defs>
   <g clip-path="url(#bar-clip)">
     <svg x="20" y="50" width="720" height="12">
-      <rect x="0.00%" width="40.25%" height="100%" fill="#b07219" class="bar-rect" style="animation-delay: 0.50s" />
-      <rect x="40.25%" width="17.36%" height="100%" fill="#A97BFF" class="bar-rect" style="animation-delay: 0.55s" />
-      <rect x="57.61%" width="11.37%" height="100%" fill="#dea584" class="bar-rect" style="animation-delay: 0.60s" />
-      <rect x="68.98%" width="7.02%" height="100%" fill="#3572A5" class="bar-rect" style="animation-delay: 0.65s" />
-      <rect x="76.00%" width="5.57%" height="100%" fill="#00ADD8" class="bar-rect" style="animation-delay: 0.70s" />
-      <rect x="81.57%" width="3.93%" height="100%" fill="#3178c6" class="bar-rect" style="animation-delay: 0.75s" />
-      <rect x="85.50%" width="2.82%" height="100%" fill="#e34c26" class="bar-rect" style="animation-delay: 0.80s" />
-      <rect x="88.32%" width="2.67%" height="100%" fill="#355570" class="bar-rect" style="animation-delay: 0.85s" />
-      <rect x="90.99%" width="2.58%" height="100%" fill="#f1e05a" class="bar-rect" style="animation-delay: 0.90s" />
-      <rect x="93.57%" width="2.26%" height="100%" fill="#7355dd" class="bar-rect" style="animation-delay: 0.95s" />
-      <rect x="95.83%" width="0.81%" height="100%" fill="#663399" class="bar-rect" style="animation-delay: 1.00s" />
-      <rect x="96.64%" width="0.49%" height="100%" fill="#c6538c" class="bar-rect" style="animation-delay: 1.05s" />
-      <rect x="97.13%" width="0.40%" height="100%" fill="#89e051" class="bar-rect" style="animation-delay: 1.10s" />
-      <rect x="97.53%" width="0.37%" height="100%" fill="#222c37" class="bar-rect" style="animation-delay: 1.15s" />
-      <rect x="97.90%" width="0.36%" height="100%" fill="#41b883" class="bar-rect" style="animation-delay: 1.20s" />
-      <rect x="98.26%" width="0.29%" height="100%" fill="#5686a5" class="bar-rect" style="animation-delay: 1.25s" />
-      <rect x="98.55%" width="0.27%" height="100%" fill="#6594b9" class="bar-rect" style="animation-delay: 1.30s" />
-      <rect x="98.82%" width="0.20%" height="100%" fill="#8847B9" class="bar-rect" style="animation-delay: 1.35s" />
-      <rect x="99.02%" width="0.18%" height="100%" fill="#384d54" class="bar-rect" style="animation-delay: 1.40s" />
-      <rect x="99.20%" width="0.14%" height="100%" fill="#012456" class="bar-rect" style="animation-delay: 1.45s" />
+      <rect x="0.00%" width="40.09%" height="100%" fill="#b07219" class="bar-rect" style="animation-delay: 0.50s" />
+      <rect x="40.09%" width="17.29%" height="100%" fill="#A97BFF" class="bar-rect" style="animation-delay: 0.55s" />
+      <rect x="57.38%" width="11.33%" height="100%" fill="#dea584" class="bar-rect" style="animation-delay: 0.60s" />
+      <rect x="68.71%" width="6.99%" height="100%" fill="#3572A5" class="bar-rect" style="animation-delay: 0.65s" />
+      <rect x="75.70%" width="5.55%" height="100%" fill="#00ADD8" class="bar-rect" style="animation-delay: 0.70s" />
+      <rect x="81.25%" width="4.45%" height="100%" fill="#3178c6" class="bar-rect" style="animation-delay: 0.75s" />
+      <rect x="85.70%" width="2.81%" height="100%" fill="#e34c26" class="bar-rect" style="animation-delay: 0.80s" />
+      <rect x="88.51%" width="2.66%" height="100%" fill="#355570" class="bar-rect" style="animation-delay: 0.85s" />
+      <rect x="91.17%" width="2.42%" height="100%" fill="#f1e05a" class="bar-rect" style="animation-delay: 0.90s" />
+      <rect x="93.59%" width="2.25%" height="100%" fill="#7355dd" class="bar-rect" style="animation-delay: 0.95s" />
+      <rect x="95.84%" width="0.81%" height="100%" fill="#663399" class="bar-rect" style="animation-delay: 1.00s" />
+      <rect x="96.65%" width="0.49%" height="100%" fill="#c6538c" class="bar-rect" style="animation-delay: 1.05s" />
+      <rect x="97.14%" width="0.40%" height="100%" fill="#89e051" class="bar-rect" style="animation-delay: 1.10s" />
+      <rect x="97.54%" width="0.37%" height="100%" fill="#222c37" class="bar-rect" style="animation-delay: 1.15s" />
+      <rect x="97.91%" width="0.36%" height="100%" fill="#41b883" class="bar-rect" style="animation-delay: 1.20s" />
+      <rect x="98.27%" width="0.29%" height="100%" fill="#5686a5" class="bar-rect" style="animation-delay: 1.25s" />
+      <rect x="98.56%" width="0.27%" height="100%" fill="#6594b9" class="bar-rect" style="animation-delay: 1.30s" />
+      <rect x="98.83%" width="0.20%" height="100%" fill="#8847B9" class="bar-rect" style="animation-delay: 1.35s" />
+      <rect x="99.03%" width="0.18%" height="100%" fill="#384d54" class="bar-rect" style="animation-delay: 1.40s" />
+      <rect x="99.21%" width="0.13%" height="100%" fill="#012456" class="bar-rect" style="animation-delay: 1.45s" />
       <rect x="99.34%" width="0.13%" height="100%" fill="#3d6ac9" class="bar-rect" style="animation-delay: 1.50s" />
       <rect x="99.47%" width="0.11%" height="100%" fill="#6E4C13" class="bar-rect" style="animation-delay: 1.55s" />
       <rect x="99.58%" width="0.11%" height="100%" fill="#844FBA" class="bar-rect" style="animation-delay: 1.60s" />
@@ -48,25 +48,25 @@
     </svg>
   </g>
   <circle class="legend-item" style="animation-delay: 1.00s" cx="30" cy="100" r="5" fill="#b07219" />
-  <text class="legend-item" style="animation-delay: 1.00s" x="45" y="105" fill="#c9d1d9" font-family="sans-serif" font-size="12">Java 40.25%</text>
+  <text class="legend-item" style="animation-delay: 1.00s" x="45" y="105" fill="#c9d1d9" font-family="sans-serif" font-size="12">Java 40.09%</text>
   <circle class="legend-item" style="animation-delay: 1.02s" cx="30" cy="120" r="5" fill="#A97BFF" />
-  <text class="legend-item" style="animation-delay: 1.02s" x="45" y="125" fill="#c9d1d9" font-family="sans-serif" font-size="12">Kotlin 17.36%</text>
+  <text class="legend-item" style="animation-delay: 1.02s" x="45" y="125" fill="#c9d1d9" font-family="sans-serif" font-size="12">Kotlin 17.29%</text>
   <circle class="legend-item" style="animation-delay: 1.04s" cx="30" cy="140" r="5" fill="#dea584" />
-  <text class="legend-item" style="animation-delay: 1.04s" x="45" y="145" fill="#c9d1d9" font-family="sans-serif" font-size="12">Rust 11.37%</text>
+  <text class="legend-item" style="animation-delay: 1.04s" x="45" y="145" fill="#c9d1d9" font-family="sans-serif" font-size="12">Rust 11.33%</text>
   <circle class="legend-item" style="animation-delay: 1.06s" cx="30" cy="160" r="5" fill="#3572A5" />
-  <text class="legend-item" style="animation-delay: 1.06s" x="45" y="165" fill="#c9d1d9" font-family="sans-serif" font-size="12">Python 7.02%</text>
+  <text class="legend-item" style="animation-delay: 1.06s" x="45" y="165" fill="#c9d1d9" font-family="sans-serif" font-size="12">Python 6.99%</text>
   <circle class="legend-item" style="animation-delay: 1.08s" cx="30" cy="180" r="5" fill="#00ADD8" />
-  <text class="legend-item" style="animation-delay: 1.08s" x="45" y="185" fill="#c9d1d9" font-family="sans-serif" font-size="12">Go 5.57%</text>
+  <text class="legend-item" style="animation-delay: 1.08s" x="45" y="185" fill="#c9d1d9" font-family="sans-serif" font-size="12">Go 5.55%</text>
   <circle class="legend-item" style="animation-delay: 1.10s" cx="30" cy="200" r="5" fill="#3178c6" />
-  <text class="legend-item" style="animation-delay: 1.10s" x="45" y="205" fill="#c9d1d9" font-family="sans-serif" font-size="12">TypeScript 3.93%</text>
+  <text class="legend-item" style="animation-delay: 1.10s" x="45" y="205" fill="#c9d1d9" font-family="sans-serif" font-size="12">TypeScript 4.45%</text>
   <circle class="legend-item" style="animation-delay: 1.12s" cx="30" cy="220" r="5" fill="#e34c26" />
-  <text class="legend-item" style="animation-delay: 1.12s" x="45" y="225" fill="#c9d1d9" font-family="sans-serif" font-size="12">HTML 2.82%</text>
+  <text class="legend-item" style="animation-delay: 1.12s" x="45" y="225" fill="#c9d1d9" font-family="sans-serif" font-size="12">HTML 2.81%</text>
   <circle class="legend-item" style="animation-delay: 1.14s" cx="30" cy="240" r="5" fill="#355570" />
-  <text class="legend-item" style="animation-delay: 1.14s" x="45" y="245" fill="#c9d1d9" font-family="sans-serif" font-size="12">GDScript 2.67%</text>
+  <text class="legend-item" style="animation-delay: 1.14s" x="45" y="245" fill="#c9d1d9" font-family="sans-serif" font-size="12">GDScript 2.66%</text>
   <circle class="legend-item" style="animation-delay: 1.16s" cx="30" cy="260" r="5" fill="#f1e05a" />
-  <text class="legend-item" style="animation-delay: 1.16s" x="45" y="265" fill="#c9d1d9" font-family="sans-serif" font-size="12">JavaScript 2.58%</text>
+  <text class="legend-item" style="animation-delay: 1.16s" x="45" y="265" fill="#c9d1d9" font-family="sans-serif" font-size="12">JavaScript 2.42%</text>
   <circle class="legend-item" style="animation-delay: 1.18s" cx="30" cy="280" r="5" fill="#7355dd" />
-  <text class="legend-item" style="animation-delay: 1.18s" x="45" y="285" fill="#c9d1d9" font-family="sans-serif" font-size="12">C# 2.26%</text>
+  <text class="legend-item" style="animation-delay: 1.18s" x="45" y="285" fill="#c9d1d9" font-family="sans-serif" font-size="12">C# 2.25%</text>
   <circle class="legend-item" style="animation-delay: 1.20s" cx="30" cy="300" r="5" fill="#663399" />
   <text class="legend-item" style="animation-delay: 1.20s" x="45" y="305" fill="#c9d1d9" font-family="sans-serif" font-size="12">CSS 0.81%</text>
   <circle class="legend-item" style="animation-delay: 1.22s" cx="30" cy="320" r="5" fill="#c6538c" />
@@ -86,7 +86,7 @@
   <circle class="legend-item" style="animation-delay: 1.36s" cx="30" cy="460" r="5" fill="#384d54" />
   <text class="legend-item" style="animation-delay: 1.36s" x="45" y="465" fill="#c9d1d9" font-family="sans-serif" font-size="12">Dockerfile 0.18%</text>
   <circle class="legend-item" style="animation-delay: 1.38s" cx="30" cy="480" r="5" fill="#012456" />
-  <text class="legend-item" style="animation-delay: 1.38s" x="45" y="485" fill="#c9d1d9" font-family="sans-serif" font-size="12">PowerShell 0.14%</text>
+  <text class="legend-item" style="animation-delay: 1.38s" x="45" y="485" fill="#c9d1d9" font-family="sans-serif" font-size="12">PowerShell 0.13%</text>
   <circle class="legend-item" style="animation-delay: 1.40s" cx="30" cy="500" r="5" fill="#3d6ac9" />
   <text class="legend-item" style="animation-delay: 1.40s" x="45" y="505" fill="#c9d1d9" font-family="sans-serif" font-size="12">Lean 0.13%</text>
   <circle class="legend-item" style="animation-delay: 1.42s" cx="30" cy="520" r="5" fill="#6E4C13" />
